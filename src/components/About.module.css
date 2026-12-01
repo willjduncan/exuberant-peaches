@@ -1,0 +1,79 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
+}
+
+.para {
+  max-width: 64ch;
+  color: var(--text-muted);
+  font-size: 1.125rem;
+  margin-bottom: 1.25rem;
+}
+
+.subhead {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 2.25rem 0 1rem;
+}
+
+.aside .subhead {
+  margin-top: 0;
+}
+
+.edu {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.edu li {
+  display: flex;
+  flex-direction: column;
+}
+
+.eduDetail {
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+}
+
+.aside {
+  padding: 1.75rem;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 861px) {
+  .aside {
+    margin-top: 4.5rem;
+  }
+}
+
+.facts {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.fact {
+  display: flex;
+  flex-direction: column;
+  padding-left: 1rem;
+  border-left: 2px solid var(--accent);
+}
+
+.fact span {
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 860px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
