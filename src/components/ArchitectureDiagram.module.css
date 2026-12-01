@@ -1,0 +1,100 @@
+.figure {
+  margin: 0;
+}
+
+.scroll {
+  overflow-x: auto;
+  padding: 1.25rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.svg {
+  width: 100%;
+  min-width: 680px;
+  height: auto;
+  font-family: var(--font-sans);
+}
+
+.box,
+.boxAccent,
+.boxSide {
+  stroke-width: 1.25;
+}
+
+.box {
+  fill: var(--bg-elev);
+  stroke: var(--border);
+}
+
+.boxAccent {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+}
+
+.boxSide {
+  fill: var(--bg-muted);
+  stroke: var(--border);
+  stroke-dasharray: 4 3;
+}
+
+.title {
+  fill: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.sub {
+  fill: var(--text-muted);
+  font-size: 11.5px;
+  text-anchor: middle;
+}
+
+.rowLabel {
+  fill: var(--text);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.rowSub {
+  fill: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.line line {
+  stroke: var(--text-muted);
+  stroke-width: 1.25;
+  opacity: 0.7;
+}
+
+.dashed line {
+  stroke: var(--text-muted);
+  stroke-width: 1.25;
+  stroke-dasharray: 4 4;
+  opacity: 0.6;
+}
+
+.arrowHead {
+  fill: var(--text-muted);
+}
+
+.dbBody {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+  stroke-width: 1.25;
+}
+
+.dbTop {
+  fill: var(--bg-elev);
+  stroke: var(--accent);
+  stroke-width: 1.25;
+}
+
+.figcaption {
+  margin-top: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
