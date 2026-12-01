@@ -2,7 +2,7 @@
 
 Personal portfolio site for Will J. Duncan, full-stack developer (C#/.NET, SQL, TypeScript, Azure).
 
-**Live:** https://willjduncan.github.io/exuberant-peaches/
+**Live:** https://willjduncan.github.io/profile/
 
 ## Stack
 
